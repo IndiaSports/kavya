@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <!-- Meta Pixel Code (Extended) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '1506570981582498');
+
+    // Core PageView
+    fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none"
+           src="https://www.facebook.com/tr?id=1506570981582498&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>𝑲𝑨𝑽𝒀𝑨🧚</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            width: 100%;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #FFD6E7, #FF69B4, #C71585);
+            color: #333;
+            min-height: 100vh;
+            background-attachment: fixed;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 20px 0 14px;
+        }
+
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .profile-dp {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            margin-bottom: 16px;
+            box-shadow: 0 6px 15px rgba(199, 21, 133, 0.4);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #9B30FF, #C71585);
+        }
+
+        .profile-dp svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .profile-name {
+            font-size: 1.85rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+            color: #fff;
+            line-height: 1.2;
+        }
+
+        .tagline {
+            font-size: 1.08rem;
+            margin-bottom: 18px;
+            color: #FFE4F3;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .btn {
+            display: block;
+            background: #8A2BE2;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            padding: 15px 18px;
+            margin: 8px 0;
+            text-align: center;
+            width: 100%;
+            border: none;
+            font-size: 1.08rem;
+            box-shadow: 0 4px 10px rgba(138, 43, 226, 0.4);
+            transition: all 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(138, 43, 226, 0.6);
+            background: #9B30FF;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .btn:hover:after {
+            left: 100%;
+        }
+
+        .mobile-header-btn {
+            display: none;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            margin: 16px 0;
+            padding: 14px 10px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .stat-item {
+            flex: 1;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.2;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #FFE4F3;
+            margin-top: 2px;
+        }
+
+        .features {
+            padding: 20px 16px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            margin: 16px 0;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.38rem;
+            margin-bottom: 16px;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .feature-list {
+            list-style: none;
+            max-width: 340px;
+            margin: 0 auto;
+        }
+
+        .feature-item {
+            padding: 11px 4px;
+            color: #fff;
+            font-size: 1.02rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-item:last-child {
+            border-bottom: none;
+        }
+
+        .feature-item:before {
+            content: "✓";
+            color: #8A2BE2;
+            font-weight: bold;
+            margin-right: 10px;
+            background: #fff;
+            min-width: 20px;
+            height: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            border-radius: 50%;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 18px 8px;
+            margin: 14px 0 10px;
+        }
+
+        .cta-title {
+            font-size: 1.45rem;
+            margin-bottom: 8px;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .cta-text {
+            color: #FFE4F3;
+            margin-bottom: 14px;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .advertiser {
+            color: #FFE4F3;
+            font-size: 0.98rem;
+            margin-top: 6px;
+            margin-bottom: 14px;
+            font-weight: 500;
+        }
+
+        .mobile-buttons {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.92);
+            padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+            display: none;
+            z-index: 100;
+            box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .mobile-buttons .btn {
+            margin: 0;
+            padding: 14px 16px;
+            font-size: 1.05rem;
+        }
+
+        @media (max-width: 768px) {
+            .desktop-btn {
+                display: none;
+            }
+
+            .mobile-header-btn {
+                display: block;
+                margin-top: 8px;
+            }
+
+            .mobile-buttons {
+                display: block;
+            }
+
+            .container {
+                padding-bottom: 88px;
+            }
+
+            .profile-dp {
+                width: 120px;
+                height: 120px;
+            }
+
+            .profile-name {
+                font-size: 1.65rem;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .mobile-buttons {
+                display: none;
+            }
+
+            .desktop-btn {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="profile-container">
+                <div class="profile-dp" aria-label="𝑲𝑨𝑽𝒀𝑨🧚 प्रोफ़ाइल">
+                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K Monogram">
+                        <defs>
+                            <linearGradient id="dpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#8A2BE2" />
+                                <stop offset="55%" stop-color="#FF4DA6" />
+                                <stop offset="100%" stop-color="#C71585" />
+                            </linearGradient>
+                            <linearGradient id="letterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#FFFFFF" />
+                                <stop offset="100%" stop-color="#FFE4F3" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="60" cy="60" r="60" fill="url(#dpGrad)" />
+                        <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="2" />
+                        <path d="M36 28 H50 V55 L74 28 H91 L64 58 L93 92 H75 L54 66 L50 71 V92 H36 Z" fill="url(#letterGrad)" />
+                        <circle cx="92" cy="28" r="3" fill="#FFF7FB" />
+                        <circle cx="28" cy="88" r="2.5" fill="#FFE4F3" />
+                    </svg>
+                </div>
+                <h1 class="profile-name" style="color:#fff;">𝑲𝑨𝑽𝒀𝑨🧚</h1>
+                <div class="tagline" style="color:#FFE4F3;">रोज़ाना क्रिकेट जानकारी और स्कोर अपडेट</div>
+                <a href="https://t.me/+LNpuSxuWEJQ4NjA9" class="btn desktop-btn" style="background:#8A2BE2;color:#fff;">मुफ़्त टेलीग्राम जॉइन करें</a>
+                <a href="https://t.me/+LNpuSxuWEJQ4NjA9" class="btn mobile-header-btn" style="background:#8A2BE2;color:#fff;">मुफ़्त टेलीग्राम जॉइन करें</a>
+            </div>
+        </header>
+
+        <div class="stats" style="background:rgba(255,255,255,0.2);">
+            <div class="stat-item">
+                <div class="stat-number" style="color:#fff;">95%</div>
+                <div class="stat-label" style="color:#FFE4F3;">कवरेज</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" style="color:#fff;">50K+</div>
+                <div class="stat-label" style="color:#FFE4F3;">सदस्य</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" style="color:#fff;">24/7</div>
+                <div class="stat-label" style="color:#FFE4F3;">अपडेट्स</div>
+            </div>
+        </div>
+
+        <section class="features" style="background:rgba(255,255,255,0.2);">
+            <h2 class="section-title" style="color:#fff;">आपको क्या मिलेगा</h2>
+            <ul class="feature-list">
+                <li class="feature-item" style="color:#fff;">पिच और मौसम की जानकारी</li>
+                <li class="feature-item" style="color:#fff;">टीम और प्लेइंग XI न्यूज़</li>
+                <li class="feature-item" style="color:#fff;">रोज़ाना क्रिकेट नोट्स</li>
+                <li class="feature-item" style="color:#fff;">लाइव स्कोर अलर्ट</li>
+                <li class="feature-item" style="color:#fff;">मैच सारांश</li>
+            </ul>
+        </section>
+
+        <section class="cta-section">
+            <h2 class="cta-title" style="color:#fff;">टेलीग्राम चैनल जॉइन करें</h2>
+            <p class="cta-text" style="color:#FFE4F3;">for paid promo; DM @kavyacricgalaxy</p>
+            <div class="advertiser" style="color:#FFE4F3;">
+                टेलीग्राम खोलने के लिए नीचे टैप करें
+            </div>
+            <a href="https://t.me/kavyacricgalaxy" class="btn desktop-btn" style="background:#8A2BE2;color:#fff;">msg for paid promotion</a>
+        </section>
+    </div>
+
+    <div class="mobile-buttons" style="background:rgba(0,0,0,0.92);">
+        <a href="https://t.me/+LNpuSxuWEJQ4NjA9" class="btn" style="background:#8A2BE2;color:#fff;">मुफ़्त टेलीग्राम जॉइन करें</a>
+    </div>
+</body>
+</html>
